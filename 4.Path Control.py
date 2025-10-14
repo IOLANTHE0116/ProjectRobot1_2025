@@ -1,4 +1,3 @@
-# -*- coding: utf-8-*-# Encoding cookie added by Mu Editor
 from microbit import sleep, display, Image, button_a, button_b
 import tinybit
 
