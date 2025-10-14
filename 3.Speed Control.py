@@ -1,4 +1,3 @@
-# -*- coding: utf-8-*-# Encoding cookie added by Mu Editor
 import tinybit
 
 while True:
